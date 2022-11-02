@@ -27,7 +27,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/list - Success </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/list - Success </p>
 
 <br>
 
@@ -38,7 +38,7 @@ If this call is not successful, the result will be as follows:
     "Data": {}
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/list - Error: database is empty </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/list - Error: database is empty </p>
 
 <br>
 
@@ -50,7 +50,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/list - Error: database does not exist </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/list - Error: database does not exist </p>
 
 <br>
 
@@ -74,7 +74,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/generate - Success <h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/generate - Success <p>
 
 <br>
 
@@ -98,7 +98,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/add - Success </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/add - Success </p>
 
 <br>
 
@@ -112,7 +112,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/add - Error: id is already exists </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/add - Error: id is already exists </p>
 
 <br>
 
@@ -124,7 +124,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/add - Error: database does not exist </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/add - Error: database does not exist </p>
 
 <br>
 
@@ -155,7 +155,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/view - Success: with data </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/view - Success: with data </p>
 
 <br>
 
@@ -164,7 +164,7 @@ If this call is successful, the result will be as follows:
     "Data": {}
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/view - Success: without data </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/view - Success: without data </p>
 
 <br>
 
@@ -175,7 +175,7 @@ If this call is not successful, the result will be as follows:
     "Data": {}
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/view - Error: without id </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/view - Error: without id </p>
 
 <br>
 
@@ -187,7 +187,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/view - Error: database does not exist </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/view - Error: database does not exist </p>
 
 <br>
 
@@ -211,7 +211,10 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/delete - Success </h5>
+
+[^1]: This is the first footnote.
+
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/delete - Success </p>
 
 <br>
 
@@ -225,7 +228,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/delete - Error: host was not deleted because the id was not provided </h5>
+<p style="font-style: italic; font-size: 12px;"> /api/hosts/delete - Error: host was not deleted because the id was not provided </p>
 
 <br>
 
@@ -237,4 +240,4 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-<h5 style="font-style: italic;"> /api/hosts/delete - Error: database does not exist </h5>
+<p style="font-style: italic; font-size: 12px; font-size: 12px;"> /api/hosts/delete - Error: database does not exist </p>

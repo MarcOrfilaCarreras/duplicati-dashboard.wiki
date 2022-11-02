@@ -12,7 +12,7 @@ To test this call, run the following command:
 curl --location --request GET 'http://127.0.0.1:9008/api/hosts/list'
 ```
 
-#### Responses
+<br>
 
 If this call is successful, the result will be as follows:
 
@@ -27,7 +27,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/list - Success*
+<h5 style="font-style: italic;"> /api/hosts/list - Success </h5>
 
 <br>
 
@@ -38,7 +38,7 @@ If this call is not successful, the result will be as follows:
     "Data": {}
 }
 ```
-##### */api/hosts/list - Error: database is empty*
+<h5 style="font-style: italic;"> /api/hosts/list - Error: database is empty </h5>
 
 <br>
 
@@ -50,7 +50,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/list - Error: database does not exist*
+<h5 style="font-style: italic;"> /api/hosts/list - Error: database does not exist </h5>
 
 <br>
 
@@ -62,7 +62,7 @@ To test this call, run the following command:
 curl --location --request GET 'http://127.0.0.1:9008/api/hosts/generate'
 ```
 
-#### Responses
+<br>
 
 If this call is successful, the result will be as follows:
 
@@ -74,7 +74,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/generate - Success*
+<h5 style="font-style: italic;"> /api/hosts/generate - Success <h5>
 
 <br>
 
@@ -86,7 +86,7 @@ To test this call, run the following command:
 curl --location --request GET 'http://127.0.0.1:9008/api/hosts/add?id=8m339le6jac0&name=test'
 ```
 
-#### Responses
+<br>
 
 If this call is successful, the result will be as follows:
 
@@ -98,7 +98,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/add - Success*
+<h5 style="font-style: italic;"> /api/hosts/add - Success </h5>
 
 <br>
 
@@ -112,7 +112,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/add - Error: id is already exists*
+<h5 style="font-style: italic;"> /api/hosts/add - Error: id is already exists </h5>
 
 <br>
 
@@ -124,7 +124,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/add - Error: database does not exist*
+<h5 style="font-style: italic;"> /api/hosts/add - Error: database does not exist </h5>
 
 <br>
 
@@ -136,7 +136,7 @@ To test this call, run the following command:
 curl --location --request GET 'http://127.0.0.1:9008/api/hosts/view?host=8m339le6jac0'
 ```
 
-#### Responses
+<br>
 
 If this call is successful, the result will be as follows:
 
@@ -155,7 +155,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/view - Success: with data*
+<h5 style="font-style: italic;"> /api/hosts/view - Success: with data </h5>
 
 <br>
 
@@ -164,7 +164,7 @@ If this call is successful, the result will be as follows:
     "Data": {}
 }
 ```
-##### */api/hosts/view - Success: without data*
+<h5 style="font-style: italic;"> /api/hosts/view - Success: without data </h5>
 
 <br>
 
@@ -175,7 +175,7 @@ If this call is not successful, the result will be as follows:
     "Data": {}
 }
 ```
-##### */api/hosts/view - Error: without id*
+<h5 style="font-style: italic;"> /api/hosts/view - Error: without id </h5>
 
 <br>
 
@@ -187,7 +187,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/view - Error: database does not exist*
+<h5 style="font-style: italic;"> /api/hosts/view - Error: database does not exist </h5>
 
 <br>
 
@@ -199,7 +199,7 @@ To test this call, run the following command:
 curl --location --request GET 'http://127.0.0.1:9008/api/hosts/delete?host=8m339le6jac0'
 ```
 
-#### Responses
+<br>
 
 If this call is successful, the result will be as follows:
 
@@ -211,7 +211,7 @@ If this call is successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/delete - Success*
+<h5 style="font-style: italic;"> /api/hosts/delete - Success </h5>
 
 <br>
 
@@ -225,7 +225,7 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/delete - Error: host was not deleted because the id was not provided*
+<h5 style="font-style: italic;"> /api/hosts/delete - Error: host was not deleted because the id was not provided </h5>
 
 <br>
 
@@ -237,6 +237,4 @@ If this call is not successful, the result will be as follows:
     }
 }
 ```
-##### */api/hosts/delete - Error: database does not exist*
-
-<br>
+<h5 style="font-style: italic;"> /api/hosts/delete - Error: database does not exist </h5>
